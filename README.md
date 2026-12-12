@@ -164,6 +164,8 @@ R_odd(N) = N^3/3 + 7*N^2/2 + 14*N/3 - 11/2.
 | 29 | 11203 | 2.76897 |
 | 31 | 13433 | 2.76806 |
 
+As part of this project, we also found an [872-product scheme for 11×11 matrix multiplication](schemes/11x11x11_r872.npz) with coefficients in {−1, 0, 1}.
+
 ## Citation
 
 ```bibtex
