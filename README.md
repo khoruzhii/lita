@@ -4,18 +4,18 @@ This repository contains rational schemes for square matrix multiplication and t
 
 | N | rank R | ω |
 |---:|---:|---:|
-| 14 | 1593 | 2.79394 |
-| 16 | 2236 | 2.78168 |
-| 18 | 3031 | 2.77357 |
-| 20 | 3994 | 2.76812 |
-| 22 | 5141 | 2.76444 |
-| 24 | 6488 | 2.76198 |
-| 26 | 8051 | 2.76037 |
-| 28 | 9846 | 2.75938 |
-| 30 | 11889 | 2.75884 |
-| 32 | 14196 | **2.75864** |
+| 14 | 1586 | 2.79227 |
+| 16 | 2228 | 2.78038 |
+| 18 | 3022 | 2.77254 |
+| 20 | 3984 | 2.76728 |
+| 22 | 5130 | 2.76375 |
+| 24 | 6476 | 2.76139 |
+| 26 | 8038 | 2.75987 |
+| 28 | 9832 | 2.75895 |
+| 30 | 11874 | 2.75847 |
+| 32 | 14180 | **2.75831** |
 
-For `N=32`, rank `14196` gives the smallest exponent in this catalogue and improves the `N=44` exponent `2.77320` reported by Schwartz and Zwecher in [arXiv:2508.01748](https://arxiv.org/abs/2508.01748) to `2.75864`.
+For `N=32`, rank `14180` gives the smallest exponent in this catalogue and improves the `N=44` exponent `2.77320` reported by Schwartz and Zwecher in [arXiv:2508.01748](https://arxiv.org/abs/2508.01748) to `2.75831`.
 
 ## Repository Contents
 
@@ -52,7 +52,7 @@ The following example loads a scheme and uses it to multiply two matrices:
 import json
 import numpy as np
 
-path = "schemes/19x19x19_r3981.npz"
+path = "schemes/19x19x19_r3633.npz"
 
 def read_axis(npz, name, rows, cols):
     indptr = npz[f"{name}_indptr"]
@@ -87,17 +87,17 @@ C = np.einsum(
 `N ≥ 8`:
 
 ```bash
-python scripts/lita.py 22 schemes/22x22x22_r5141.npz
+python scripts/lita.py 22 schemes/22x22x22_r5130.npz
 ```
 
 Its rank is
 
 ```text
-R_even(N) = N^3/3 + 3*N^2 + 37*N/6 + 4.
+R_even(N) = N^3/3 + 3*N^2 + 17*N/3 + 4.
 ```
 
 For this family, `ω(N) = log_N R_even(N)` is minimized over even `N ≥ 8`
-at `N=32`, with `R=14196` and `ω ≈ 2.75864`.
+at `N=32`, with `R=14180` and `ω ≈ 2.75831`.
 
 This construction gives all even-dimensional schemes in `schemes/`.
 
